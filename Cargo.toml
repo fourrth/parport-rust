@@ -1,0 +1,9 @@
+[workspace]
+members = [
+    "crates/ppdev",
+    "crates/testing/lights",
+]
+resolver = "2"
+
+[workspace.dependencies]
+ppdev = {version = "0.1",path = "crates/ppdev",features = ["basic"]}

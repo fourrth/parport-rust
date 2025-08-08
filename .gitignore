@@ -1,0 +1,17 @@
+**
+
+!.gitignore
+
+!Cargo.toml
+
+!build.rs
+
+!examples
+!examples/**
+
+!crates
+!crates/**
+
+!README.md
+!LICENSE-MIT
+!LICENSE-APACHE

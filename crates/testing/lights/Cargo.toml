@@ -1,0 +1,11 @@
+[package]
+name = "lights"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "lights"
+path = "src/bin.rs"
+
+[dependencies]
+ppdev ={ workspace = true}
